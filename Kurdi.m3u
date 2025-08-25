@@ -1,0 +1,29 @@
+﻿#EXTM3U x-tvg-url="https://raw.githubusercontent.com/rideordie16/epg/main/bin/guide.xml"
+#EXTINF:-1 tvg-name="Kurdistan 2 TV"tvg-id="kurdistan2.tv"tvg-logo="https://home.hccnet.nl/t.amerongen/Kurdistan%20TV_bestanden/kurdistantv.jpg"group-title="":http-user-agent="",Kurdistan 2 TV
+https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/chunklist_w1580490768_b1700000_sleng_t64MTA4MHA=.m3u8
+#EXTINF:-1 tvg-name="Kurdistan TV"tvg-id="kurdistan.tv"tvg-logo="https://home.hccnet.nl/t.amerongen/Kurdistan%20TV_bestanden/kurdistantv.jpg"group-title="":http-user-agent="",Kurdistan TV
+https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/chunklist_w346396580_b1700000_sleng_t64MTA4MHA=.m3u8
+#EXTINF:-1 tvg-name="Sterk TV"tvg-id="sterktv1.tv"tvg-logo="https://play-lh.googleusercontent.com/bg_LPoDCexA-1a_LFnJaHlRgevNAXpeNUv0WEWQcdRjzCCfau3bbv-kDKyQqOrlNT8w"group-title="":http-user-agent="",Sterk TV
+https://5dab1db4b25fe.streamlock.net/sterk/sterktv/chunklist_w38707371.m3u8
+#EXTINF:-1 tvg-name="Ronahi Tv"tvg-id="Ronahi.tv"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg1VAByT_0zNpCl7tBW3Xj7dgt4nK8ZM0rEw&s"group-title="":http-user-agent="",Ronahi Tv
+https://iko-streamline-live1.akamaized.net/RonahiTV/master_2.m3u8
+#EXTINF:-1 tvg-name="Ava family  TV"tvg-id="avafamily.avatv.live"tvg-logo="https://cdn4.telesco.pe/file/Uwuc0gBwQI7wyY16ANvSOzLQodE4gNfkJauDvRso3y6ieHf63rHO4NETjZLnjdVGAMai5Qlm7QkvKQkcB_ybklVVo0m70zU-X1cavJpBqZune2HS7unfG1vKB0HPdfduBngOFPHXhM9A8xv1in05tsqVIxGRdo5yfEVVj0VHu-9b0Hrk0oxQOQMQRXhWTtsLByuyIAp2izCfSYkZV_5bUqDaynMjlf5X15e-xjTsYyG59Yg5NEDcJqO_SYuxTChM8C3kdc-qOFr1_BWT4hgLtcpYMVQPMpAMmYPyaglxbA4CiTYfr9LoG4zoi06O86A1ZARY0N77miW7n8ub57D2yA.jpg"group-title="":http-user-agent="",Ava family  TV
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Kurdsat TV"tvg-id="kurdsat.tv"tvg-logo="https://cdn6.aptoide.com/imgs/a/f/e/afe314a10c57d7cc20a578aa6c77fa0d_icon.png"group-title="":http-user-agent="",Kurdsat TV
+https://iko-live.akamaized.net/KurdsatTV/master_3.m3u8
+#EXTINF:-1 tvg-name="Kurdistan 24 TV"tvg-id="kurdistan24.tv"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8TYVIVoy5lA673oy_IGt6WZe6k5BC7eeB8w&s"group-title="":http-user-agent="",Kurdistan 24 TV
+https://d1x82nydcxndze.cloudfront.net/live/index_720p25.m3u8
+#EXTINF:-1 tvg-name="Farmoda TV"tvg-id="Farmoda.tv"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFyiZ-y5m5BemyqfwDIRdlo3OIS0Asc-IsSQ&s"group-title="":http-user-agent="",Farmoda TV
+https://avr.host247.net/live/FarmodaTV/chunklist_w1158226440.m3u8
+#EXTINF:-1 tvg-name="Waar TV"tvg-id="waar.tv"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlS-RgnjJ8i5o2PTbjhgLDIR6CI5csY-_APQ&s"group-title="":http-user-agent="",Waar TV
+https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
+#EXTINF:-1 tvg-name="JİN TV"tvg-id="jintv.tv"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGcjfVDGw89Z2FjCtJJPbdG4ri9q2XUxbJjA&s"group-title="":http-user-agent="",Jin TV
+https://live.jintv.org/medialive/jintv.m3u8
+#EXTINF:-1 tvg-name="Rudaw TV"tvg-id="rudaw.tv"tvg-logo="https://photos.smugmug.com/Rudaw-logo/i-7WVWZvk/0/KpP92MzbzGV2SX3ftc2J6RdbjN27V7GGc6hhgG2FZ/L/unnamed-L.png"group-title="":http-user-agent="",Rudaw TV
+https://svs.itworkscdn.net/rudawlive/rudawlive.smil/rudawpublish/rudawtv_source/chunks.m3u8
+#EXTINF:-1 tvg-name="NRT tv"tvg-id="nrt.tv"tvg-logo="https://yt3.googleusercontent.com/6G1XrscolP3Iy2xrzCwslNuKjbU1FapyJTf_sErJ1AW_kmS2z55lqoFL7wOKqPhhDcEtQnu4xjM=s900-c-k-c0x00ffffff-no-rj"group-title="":http-user-agent="",NRT tv
+https://media.streambrothers.com:1936/8226/8226/chunklist_w1134271812.m3u8
+#EXTINF:-1 tvg-name="Payam TV"tvg-id="payam.tv"tvg-logo="https://yt3.googleusercontent.com/p5kL_ggAuIcCfsKrXSVFPn896pIm9NRfc5oRD-7ijD3CsI7qgjrJFi0EgKV4CNkX_Q7gJeWE=s900-c-k-c0x00ffffff-no-rj"group-title="":http-user-agent="",Payam TV
+https://media2.streambrothers.com:1936/8218/8218/chunklist_w1886713773.m3u8
+#EXTINF:-1 tvg-name="Medya Haber TV"tvg-id="medyahaber.tv"tvg-logo="https://yt3.googleusercontent.com/TgnFA-5il-xAcdn23-8PJMK8A5fl7a-7g4i-5MiWq9vbYLIHaLDf1UxJWvEYNH97jgyg8qpL=s900-c-k-c0x00ffffff-no-rj"group-title="":http-user-agent="",Medya Haber TV
+https://www.youtube.com/@medyahaber7
